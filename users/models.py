@@ -8,12 +8,12 @@ class User(models.Model):
     updated_at = models.DateTimeField(auto_now=True, verbose_name="Modifié le")
 
     class Meta:
-        db_table = 'users'
+        db_table = 'users_django'
         ordering = ['-id']
         verbose_name = "Utilisateur"
         verbose_name_plural = "Utilisateurs"
         indexes = [
-            models.Index(fields=['email'], name='users_email_idx'),
+            models.Index(fields=['email'], name='users_django_email_idx'),
         ]
 
     def __str__(self):

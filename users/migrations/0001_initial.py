@@ -21,12 +21,12 @@ class Migration(migrations.Migration):
             options={
                 'verbose_name': 'Utilisateur',
                 'verbose_name_plural': 'Utilisateurs',
-                'db_table': 'users',
+                'db_table': 'users_django',
                 'ordering': ['-id'],
             },
         ),
         migrations.AddIndex(
             model_name='user',
-            index=models.Index(fields=['email'], name='users_email_idx'),
+            index=models.Index(fields=['email'], name='users_django_email_idx'),
         ),
     ]
